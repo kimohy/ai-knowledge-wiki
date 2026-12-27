@@ -1,0 +1,10 @@
+title: AI 지식화 Wiki
+description: AI Ontology, Semantic Layer, Knowledge Graph와 전사 AX 데이터 플랫폼 제안
+theme: minima
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+include:
+  - README.md
