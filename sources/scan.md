@@ -541,3 +541,6 @@ Threads Recent 검색(온톨로지 AI, 시맨틱 레이어, semantic layer AI)�
 ### 시사점
 - 오늘은 새 공식 발표 없이, 층 구분을 다듬는 글과 자체 구축 신호가 중심입니다. Semantic Layer 위에 소유·lineage·인용을 얹는 context layer 구분은, 어제 Unity Ontology 기본 권한 논의와 합치면 "정의가 맞는가" 다음 질문이 "누가 소유하고 어디서 왔는지를 Agent가 답에 붙일 수 있는가"로 이동하고 있음을 보여 줍니다.
 - 한계도 분명합니다. Threads 글은 방법론 없는 큐레이션 언급이고, 두 웹 글 모두 제3자 해설입니다. X 원문은 공개 검색으로 확인되지 않았습니다.
+
+## 2026-12-28 추가 조사
+- GoogleCloudPlatform/knowledge-compiler: 덱·PDF·문서·대화를 OKF v0.3 Markdown Wiki로 컴파일하는 Apache-2.0 도구. raw/wiki/index 층 분리, BM25+그래프 검색, lint, 사실 교정, 선택형 MCP. 자체 벤치마크 표본은 21노트 starter vault라 방향 신호로만 읽을 것. 분석은 wiki/analysis/knowledge-compiler.md. https://github.com/GoogleCloudPlatform/knowledge-compiler
