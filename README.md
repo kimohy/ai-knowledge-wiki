@@ -26,7 +26,7 @@ owner: Knowledge Hub (제안)
 - [제안 개요](proposal/index.md) · [로드맵](proposal/roadmap.md) · [다섯 조직](proposal/organizations.md) · [아키텍처](proposal/architecture.md) · [결정 요청](proposal/decisions.md)
 
 ## 심층 분석
-- [근거 등급 지도](analysis/evidence-map.md) · [논의의 이동](analysis/timeline.md) · [벤더 대조](analysis/vendor-comparison.md) · [자료 간 모순 판정](analysis/contradictions.md) · [AX 제안에 대한 함의](analysis/implications.md) · [연구 공백](analysis/research-gaps.md)
+- [근거 등급 지도](analysis/evidence-map.md) · [논의의 이동](analysis/timeline.md) · [벤더 대조](analysis/vendor-comparison.md) · [자료 간 모순 판정](analysis/contradictions.md) · [AX 제안에 대한 함의](analysis/implications.md) · [연구 공백](analysis/research-gaps.md) · [2026-12-27 추가 리서치: 소셜](analysis/research-2026-12-27-social.md) · [벤더](analysis/research-2026-12-27-vendors.md) · [논문·표준](analysis/research-2026-12-27-research.md)
 
 ## 판단 기준
 - [실패 유형 진단](playbooks/failure-diagnosis.md) — 어느 층이 필요한지 가르는 순서
