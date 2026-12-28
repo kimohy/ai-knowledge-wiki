@@ -2,7 +2,7 @@
 type: Concept
 title: OKF와 Apache Ossie
 status: approved
-updated: 2026-12-27
+updated: 2026-12-28
 owner: Knowledge Hub (제안)
 ---
 
@@ -69,6 +69,8 @@ default_time_dimension: date_dim.fiscal_quarter
 - Apache Ossie는 구 Open Semantic Interchange로 Snowflake, Salesforce, dbt Labs 등이 주도하고 Microsoft가 2026-10에 합류했다. 그러나 Apache 릴리스는 아직 없고 스펙 릴리스는 0.1.1 하나뿐이며, Ossie는 실행 엔진이 아니라 파일 형식이다(Motley 대조, 2026-12-22 갱신).
 - 변환 손실은 침묵으로 나타난다. Snowflake 가져오기는 해당 방언 식이 없는 필드와 지표를 조용히 건너뛰고, unique key와 커스텀 확장이 빠지는 사례가 확인됐다(OWOX, 2026-12-17). ohi LinkML처럼 옮기지 못한 부분을 경고 목록으로 보고하는 태도가 실사에서 요구할 형태다(2026-12-18).
 - 벤더 표기가 갈린다. Databricks 보도자료는 RDF, OWL, OKF, Ossie import/export 지원을 쓰지만 공식 블로그는 coming soon으로 표기한다(2026-12-17 확인). Denodo는 importer와 exporter를 문서에 명시한다. 문서 기준 export가 명시된 플랫폼은 Oracle과 Microsoft뿐이라는 대조도 있다(MithraLens, 2026-12-17). MCP로 물을 수 있는 것과 정의를 꺼내 갈 수 있는 것은 다른 성질이다.
+
+- 왕복 실측이 버전 문제를 드러냈다. Snowflake 네이티브 SQL 0.1.1, Fabric Semantic Views preview 0.2.0.dev0, 오픈소스 변환기 0.3.0.dev0이 동시에 살아 있고, DAX 식 392개 중 SQL로 옮겨진 것은 57개, 행 수준 보안은 stash에만 남으며, 재무 지표가 NULL로 바뀌는 사례가 보고됐다(Databasin 왕복 감사, 2026-12-05). 실사에서는 표준 지원 여부가 아니라 어느 버전을 어느 방향으로 변환하며 손실 목록을 경고로 받는지를 고정해야 한다.
 
 ## 한계와 확인할 것
 

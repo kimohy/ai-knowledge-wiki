@@ -544,3 +544,23 @@ Threads Recent 검색(온톨로지 AI, 시맨틱 레이어, semantic layer AI)�
 
 ## 2026-12-28 추가 조사
 - GoogleCloudPlatform/knowledge-compiler: 덱·PDF·문서·대화를 OKF v0.3 Markdown Wiki로 컴파일하는 Apache-2.0 도구. raw/wiki/index 층 분리, BM25+그래프 검색, lint, 사실 교정, 선택형 MCP. 자체 벤치마크 표본은 21노트 starter vault라 방향 신호로만 읽을 것. 분석은 wiki/analysis/knowledge-compiler.md. https://github.com/GoogleCloudPlatform/knowledge-compiler
+
+## 2026-12-28 10:24 스캔
+
+Threads Recent 검색(온톨로지 AI, 지식그래프 온톨로지, 시맨틱 레이어, semantic layer AI)과 social.search(2026-12-27 이후, 지켜보는 @ilhyukahn·@bryanaiphd_·@chihuahua_ai.lab 포함)를 확인했습니다. 지켜보는 세 계정의 새 관련 글은 검색되지 않았고, 시맨틱 레이어 검색은 동음이의 노이즈가 대부분이었습니다. site:x.com 공개 검색에서는 X 원문이 검색되지 않아, X 논의는 이번에도 확인 범위에 넣지 못했습니다. 빅테크·데이터 플랫폼(Microsoft Fabric IQ, Google Knowledge Catalog, AWS Context, Databricks Unity Ontology, Snowflake Business Ontology·Cortex Sense, Palantir Ontology, Salesforce/Tableau, SAP, ServiceNow, IBM, Oracle, dbt Labs, Apache Ossie)은 공개 웹으로 확인했으나 2026-12-27 이후 새 공식 발표는 찾지 못했습니다. 아래는 새로 확인한 자료입니다. 항목별 분석은 wiki/analysis/research-2026-12-28.md에 있습니다.
+
+### Threads
+- 2026-12-28 09:43 KST, 이승훈 (@kosena21): AX Agent 플랫폼 다음 단계로 Ontology를 제시하며, ERP·CRM·MES·DW에 흩어진 데이터의 맥락이 끊기면 원인과 영향 분석이 어렵다고 적고 Timbr.ai를 업무 개념·관계·규칙으로 연결하는 Ontology 기반 플랫폼으로 소개합니다. 이어진 글에서는 개념·관계 제안을 돕는 AI Ontology 엔지니어 SOLOMON과 자연어 분석 ASK를 홍보합니다. 국내 SI·벤더 홍보 글이므로 제품 주장은 검증 근거가 아니지만, 국내 시장에서도 "Agent 다음은 Ontology"라는 판매 문법이 자리 잡았다는 신호로 읽을 수 있습니다. https://www.threads.com/@kosena21/post/DhePjlDH5_o https://www.threads.com/@kosena21/post/DhePkjqH__w
+- 2026-12-28 10:22 KST, ByungIl Kim (@bi1022.kim): 기존에 만든 의학 Ontology를 참고해 코딩 모델이 바이오 투자 미팅용 시연 화면을 빠르게 만들었다는 개인 경험입니다. Ontology가 분석 질의만이 아니라 시연·산출물 생성의 재료로 재사용되는 장면이며, 효과는 개인 보고 수준입니다. https://www.threads.com/@bi1022.kim/post/DheT8Vtnwva
+
+### 웹·논문
+- 2026-12-27, Mahdi Faraji, BASE Insights: 12월 16일 arXiv 논문 "From Assistants to Coworkers: AI Agents in the Enterprise"(arXiv:2612.27320)의 Boundary 설계를 해설합니다. Agent 자체는 전사 접근권을 갖지 않고, 권한은 특정 Agent 버전과 Enterprise Service를 잇는 Connection에 기록되며, 사람이 승인해야 활성화됩니다. 도구 호출마다 연결 활성·도구 허용·신원·인자 출처·쓰기 승인 다섯 가지를 모델 밖에서 검사합니다. 합성 기업 실험에서 다단계 과제 완료 115/116 대 일반 Agent 73/116, 은행 공격 시나리오에서는 선언되지 않은 인자 출처로 도달한 주입 목표가 143/144 대 Boundary 0으로 보고됩니다. 합성 환경·시뮬레이션 사용자 조건의 수치라 실운영 효과로 옮기면 안 되지만, 권한을 프롬프트가 아니라 모델 밖 연결 객체에 둔다는 설계는 실행 통제 논의의 가장 구체적인 형태입니다. https://baseaisys.com/blog/2026-12-27-microsoft-boundary-agent-authority.html https://arxiv.org/abs/2612.27320v1
+- 2026-12-27, Analytics Digest: Snowflake와 Databricks의 12월 릴리스를 비용과 GA 상태로 대조합니다. 두 벤더 모두 12월에 Semantic Layer·Ontology 층을 만들었고(Genie Ontology가 12월 16일 Unity Ontology로 개명, Snowflake semantic views는 12월 11일 preview), 모델 카탈로그 교체와 2027년 1월 31일 프로모션 종료가 운영 비용 변수로 붙는다는 정리입니다. 제3자 비교 글이라 수치와 일정은 벤더 문서 대조가 전제입니다. https://analyticsdigest.com/articles/2-ai-credits-vs-480-ga-features-snowflake-databricks-gap
+- 2026-12-20, FDE/Foundry News 대조: Palantir·Databricks·Snowflake가 데이터 층 권한, 도구 승인, lineage를 MCP와 도구 실행 층까지 끌고 가는 방향으로 수렴한다고 정리합니다. Palantir는 Ontology MCP에 사용자 범위와 민감 표시를 전파하고, Databricks는 Unity Catalog 권한·감사 로그에 허용·차단·승인 정책을 베타로 붙이며, Snowflake는 역할 기반 OAuth와 도구별 권한, 코딩 Agent의 always_ask 기본값을 둡니다. 벤더 문서 기반 제3자 대조입니다. https://fde.me/news/how-palantir-databricks-and-snowflake-stack-up-on-enterprise-22abd6
+- 2026-12-05, Databasin: Apache Ossie를 Snowflake와 Power BI 사이에서 실제로 왕복시켜 본 감사입니다. Snowflake 네이티브 SQL은 0.1.1, Fabric Semantic Views preview는 0.2.0.dev0, 오픈소스 변환기는 0.3.0.dev0으로 세 버전이 갈려 있고, DAX 식 392개 중 SQL로 옮겨진 것은 57개, 행 수준 보안은 stash에만 남으며, 재무 지표 두 개가 NULL로 바뀌는 사례가 보고됩니다. 이전 스캔에서 놓친 자료로, 이식성 주장을 버전 단위로 검증한 드문 실측입니다. https://dev.to/databasin/apache-ossie-for-snowflake-and-power-bi-what-survives-a-round-trip-what-turns-to-null-and-how-51aa
+- 날짜 미표기(2026-12-28 확인), Synechron: Databricks·Microsoft·Snowflake·SAP·Salesforce·ServiceNow가 Ontology·Semantic Layer를 플랫폼 안에 넣는 흐름을 정리하며, 표준에서 출발하는 대신 기존 자산에서 후보 Ontology를 유도해 올리는 방향 전환과, 외부 표준(FIBO 등)으로의 매핑 부재, 전사 횡단 context layer가 아직 열린 frontier라는 점을 짚습니다. 컨설팅 해설이라 제품 상태 주장은 문서 대조가 전제입니다. https://www.synechron.com/insight/the-ontology-goes-native-what-the-2026-platform-shift-really-means
+
+### 시사점
+- 오늘의 중심은 새 발표가 아니라 권한의 위치입니다. Boundary는 권한을 Agent 버전과 서비스 사이의 승인된 연결 객체에 두고 호출마다 모델 밖에서 검사합니다. 어제까지의 논의가 정의 승인과 기본값이었다면, 오늘은 실행 권한 자체를 누가 어떤 객체로 승인하고 회수하는가로 한 칸 더 구체화됐습니다. 전사 AX 제안의 Agent 실행 층에 "연결 단위 승인"을 명시해 반영했습니다.
+- 이식성은 버전 문제로 좁혀졌습니다. Ossie 왕복 감사에서 세 버전이 동시에 살아 있고 지표가 조용히 NULL이 되는 사례가 확인됐으므로, 표준 지원 여부가 아니라 어느 버전을 어느 방향으로 변환하며 무엇이 빠지는지를 실사 질문으로 고정해야 합니다.
+- 국내 신호는 홍보 단계입니다. Timbr.ai·SOLOMON 소개와 의학 Ontology 재사용 경험은 국내에서도 Ontology가 판매·실무 언어가 됐음을 보여 주지만, 효과 검증 자료는 아닙니다. X 원문은 공개 검색으로 확인되지 않았습니다.
