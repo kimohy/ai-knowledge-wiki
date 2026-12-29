@@ -2,7 +2,7 @@
 type: Analysis
 title: 논의의 이동 2026-12-12~28
 status: approved
-updated: 2026-12-28
+updated: 2026-12-29
 owner: Knowledge Hub (제안)
 ---
 
@@ -54,6 +54,10 @@ Threads에서 Ontology가 포장 아니냐는 회의론이 나왔고, AtScale �
 
 Boundary 논문(arXiv:2612.27320) 해설이 권한을 Agent 버전과 Enterprise Service 사이의 승인된 Connection 객체에 두는 설계를 구체화했다. 정의 승인과 기본값 논의 다음 질문이 실행 권한을 누가 어떤 객체로 승인하고 회수하는가로 이동했다. 같은 날 확인한 Ossie 왕복 감사(12월 5일 실측)는 세 버전 동시 존재와 지표의 조용한 NULL 변환으로 이식성 판정을 버전 단위로 좁혔다. 국내에서는 Ontology가 판매 언어가 된 홍보 신호가 확인됐으나 효과 검증은 여전히 비어 있다.
 
+## 12월 29일: 검증과 집행의 경계
+
+FB15k-237 검증기 실험의 저자 정정이 타입 검증과 진위 검증의 구분을 확정했다. Harbor Credit 비교(12월 28일 갱신)는 Ontology가 있어도 업무 정책은 Semantic API 같은 실행 경로에서 집행해야 하며, as_of와 cutoff 분리, 신선도 보류가 요청 설계에 들어가야 함을 실물로 보여 줬다. 뒤늦게 확인한 Salesforce Agent Identity·Memory(12월 3일 발표, 12월 8일 GA)는 신원 분리가 제품 기본 기능이 됐음을 보여 주지만 공유 메모리 쓰기 거버넌스는 비어 있다.
+
 ## 이동의 요약
 
 | 시기 | 중심 질문 | 전환을 만든 자료 |
@@ -63,6 +67,7 @@ Boundary 논문(arXiv:2612.27320) 해설이 권한을 Agent 버전과 Enterprise
 | 12/19~20 | 어떤 실패에 어떤 층이 필요한가 | Atlan 반론, Looker MCP, Netflix 사례, 실패 유형 진단 |
 | 12/21~24 | 실행과 기록을 어떻게 통제하는가 | 운영 사례, 액션 경계, 회의론, 실사 질문 세 개 |
 | 12/25~27 | 결정 기록과 지식 파일을 누가 소유하는가 | 승인 큐 사례, AKB, 기본 권한 함정, MCP 스펙 정정 |
+| 12/28~29 | 권한과 정책을 어느 객체와 경로에서 집행하는가 | Boundary 연결 승인, Ossie 버전 감사, 검증기 정정, Harbor Credit, Agent Identity |
 
 남은 질문은 근거 지도에 정리한 대로, action 경유의 안전성 직접 비교, 왕복 변환 실증, 국내 사례 효과 검증이다.
 

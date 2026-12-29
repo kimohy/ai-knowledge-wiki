@@ -2,7 +2,7 @@
 type: Concept
 title: Ontology
 status: approved
-updated: 2026-12-27
+updated: 2026-12-29
 owner: Knowledge Hub (제안)
 ---
 
@@ -39,6 +39,10 @@ owner: Knowledge Hub (제안)
 - Netflix Observability Ontology(2026-10-16 공개): 홈 화면 회귀 조사 4시간 중 대부분이 시스템마다 다른 이름으로 불리는 같은 대상의 관계를 사람이 다시 잇는 시간이었다. RDF, OWL, SHACL, SPARQL 스택 위에 Ontology를 만들고, 약 49,000개 항목의 소프트웨어 카탈로그로 검증한 뒤에만 엔티티를 만들며, 신뢰도 0.6 미만 상관 사슬은 버리고 근거와 함께 가설로만 저장한다. 초기 단계라 가설이 틀릴 때가 있고, 흡수한 것은 맥락 조립 1~2시간이지 판단 자체가 아니라고 스스로 밝힌다.
 - Palantir: 객체, 링크, action, 함수를 한 Ontology 안에 두고 action이 그 안에서 트랜잭션으로 실행된다. 다섯 플랫폼 대조(2026-12-21 재확인, 2026-12-24 재확인)에서 이 구조는 Palantir뿐이었고, 나머지는 설명은 Ontology가, 실행은 옆의 Agent와 도구가 맡는다. Databricks의 action 내장은 발표만 됐고 출시 전이며, Snowflake 문서는 Business Ontology가 운영 action 층이 아니라고 밝힌다. 제3자 문서 대조라 도입 시점에 다시 확인해야 한다.
 - 산업별 패키지: Databricks Genie for Financial Services(2026-12-10 GA)는 영역마다 패키징된 Ontology를 제공한다. 질문이 빈 Ontology를 만들 것인가에서 패키지 정의를 어디까지 덮고 누가 승인할 것인가로 바뀐다.
+
+## 제품 이름이 가리키는 네 가지
+
+2026년 12월 제품 발표에서 Ontology라는 말은 최소 네 가지를 가리킨다(Extrodata 정리, 2026-12-28). 관계 있는 거버넌스 용어집(Snowflake Business Ontology), 실시간 데이터에 바인딩된 개체 모델(Microsoft Fabric IQ), 학습된 맥락 층(Databricks Unity Ontology), RDF·OWL 형식 Ontology다. 실사의 첫 질문은 어느 쪽인지이며, 개념이 구현 지표·테이블에 연결되지 않으면 Agent가 읽을 수는 있어도 행동으로 옮길 수 없는 용어집에 머문다. 시작은 전체 모델링이 아니라 Agent가 틀리는 실제 질문에서 개념 10~20개를 뽑아 소유자를 정하고 같은 질문으로 다시 시험하는 순서가 반복해서 제시된다.
 
 ## 운영 규칙
 

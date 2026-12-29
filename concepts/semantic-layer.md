@@ -2,7 +2,7 @@
 type: Concept
 title: Semantic Layer
 status: approved
-updated: 2026-12-27
+updated: 2026-12-29
 owner: Knowledge Hub (제안)
 ---
 
@@ -17,6 +17,7 @@ owner: Knowledge Hub (제안)
 - 벤더 정확도 주장: Snowflake 47%에서 83%, Databricks 52%에서 84.5%, Google 약 4배 같은 수치는 자체 벤치마크이며 질문셋이 공개되지 않은 경우가 많다. 내부 KPI로 쓰면 안 된다.
 - Starbucks China Starling(2026-12-19): 8,000개 이상 매장의 자연어 분석 Agent가 Semantic Layer를 다섯 종류 지식 자산으로 나누고 답변 근거를 표준 근거, 통제된 파생, 미확인 정의 세 상태로 표시한다. 지표 라이브러리는 99개에서 22개 도메인 268개로 자랐고, 피드백은 자동 사실화가 아니라 지식 책임자가 승인한다. 형식적 Ontology 없이 Semantic Layer와 harness로 운영되는 사례다.
 - 전자상거래 운영 Agent 사례(2026-12-25): 핵심 KPI는 dbt Semantic Layer 정의로 고정하고, 환불과 취소 같은 상태 변경은 승인 큐를 거친다. 개인 구현 사례라 효과 검증은 없지만 계산 고정과 실행 통제가 한 Agent에 붙은 형태다.
+- Harbor Credit 비교(2026-12-28 갱신, 단일 세션): 같은 아홉 질문에서 데이터베이스 직접 접근 3/9, Ontology·Knowledge Graph 병용 7/9, Semantic API 전용 9/9였다. 그래프를 쓴 Agent는 두 그룹 명단이 다르면 검토가 필요하다는 정책을 놓쳤고 단위를 잘못 읽었지만, Semantic API는 정책과 단위를 질의 경로에서 집행했다. 규칙을 Agent가 읽어 적용하는 구조와 서비스가 모든 클라이언트에 적용하는 구조의 차이다. 지표 요청에 관계 기준일(as_of)과 기록 마감(cutoff)을 따로 받고, 원천 신선도가 부족하면 해당 보고만 보류한다. SHACL 단위 규칙은 누락은 막지만 잘못된 단위는 통과하므로 정답 사례 테스트가 따로 필요하다.
 
 ## 누가 정하나
 
@@ -50,5 +51,6 @@ owner: Knowledge Hub (제안)
 3. 우리 리전에서 GA인가, 프리뷰 제외 리전은 어디인가. 보안 레이블이 Agent 응답까지 전파되는가.
 4. 정의를 표준 형식으로 export하면 권한, 승인 상태, 출처가 함께 이동하는가.
 5. 정확도 수치는 누가 어떤 질문 집합으로 측정했는가.
+6. 업무 정책이 Agent의 규칙 읽기가 아니라 질의 경로에서 집행되는가. as_of와 cutoff를 분리해 받는가.
 
 관련: [Ontology](ontology.md) · [Context Layer](context-layer.md) · [OKF와 Apache Ossie](okf-ossie.md) · [정의 승인과 소유](../playbooks/definition-ownership.md)
