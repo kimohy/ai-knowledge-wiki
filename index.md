@@ -2,7 +2,7 @@
 type: Index
 title: AI 지식화 Wiki
 status: approved
-updated: 2026-12-29
+updated: 2026-12-30
 owner: Knowledge Hub (제안)
 ---
 
@@ -27,7 +27,7 @@ owner: Knowledge Hub (제안)
 
 ## 심층 분석
 - [인사이트 보고서](analysis/insight-report.md) · [LLM Wiki 프로토타입](analysis/llm-wiki-prototype.md) · [Google Knowledge Compiler 분석](analysis/knowledge-compiler.md) · [참조 심층 확인: 개념](analysis/reference-deepdive-concepts.md) · [벤더](analysis/reference-deepdive-vendors.md) · [논문·표준](analysis/reference-deepdive-research.md) · [공개 문서: 벤더](analysis/public-documents-vendors.md) · [개념](analysis/public-documents-concepts.md) · [논문·사례](analysis/public-documents-research.md)
-- [근거 등급 지도](analysis/evidence-map.md) · [논의의 이동](analysis/timeline.md) · [벤더 대조](analysis/vendor-comparison.md) · [자료 간 모순 판정](analysis/contradictions.md) · [AX 제안에 대한 함의](analysis/implications.md) · [연구 공백](analysis/research-gaps.md) · [2026-12-29 스캔 분석](analysis/research-2026-12-29.md) · [2026-12-28 스캔 분석](analysis/research-2026-12-28.md) · [2026-12-27 추가 리서치: 소셜](analysis/research-2026-12-27-social.md) · [벤더](analysis/research-2026-12-27-vendors.md) · [논문·표준](analysis/research-2026-12-27-research.md)
+- [근거 등급 지도](analysis/evidence-map.md) · [논의의 이동](analysis/timeline.md) · [벤더 대조](analysis/vendor-comparison.md) · [자료 간 모순 판정](analysis/contradictions.md) · [AX 제안에 대한 함의](analysis/implications.md) · [연구 공백](analysis/research-gaps.md) · [2026-12-30 스캔 분석](analysis/research-2026-12-30.md) · [2026-12-29 스캔 분석](analysis/research-2026-12-29.md) · [2026-12-28 스캔 분석](analysis/research-2026-12-28.md) · [2026-12-27 추가 리서치: 소셜](analysis/research-2026-12-27-social.md) · [벤더](analysis/research-2026-12-27-vendors.md) · [논문·표준](analysis/research-2026-12-27-research.md)
 
 ## 판단 기준
 - [실패 유형 진단](playbooks/failure-diagnosis.md) — 어느 층이 필요한지 가르는 순서

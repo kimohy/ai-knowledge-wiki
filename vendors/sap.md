@@ -2,7 +2,7 @@
 type: Entity
 title: SAP
 status: approved
-updated: 2026-12-27
+updated: 2026-12-30
 owner: Knowledge Hub (제안)
 ---
 
@@ -12,12 +12,12 @@ owner: Knowledge Hub (제안)
 
 ## 제품 구성
 - SAP Knowledge Graph: Joule Agent를 거버넌스된 데이터 제품과 Knowledge Graph에 grounding한다고 설명된다.
-- Ontology Manager: 2026년 가을 벤더 비교에서 SAP 제품으로 언급됐다.
+- Ontology Manager: 2026년 가을 벤더 비교에서 SAP 제품으로 언급됐고, 2026-12-29 E3 Magazine의 SAP TechEd 2026 정리에서는 SAP Business Data Cloud Ontology Manager가 2027년 제공 예정이라고 전한다. Knowledge Graph를 고객 고유 정보와 비SAP 소스까지 넓히는 기반이라는 설명이며, SAP 공식 문서 대조는 남아 있다.
 - Reltio 인수로 마스터 데이터를 강화한다는 보도가 있다.
 
 ## 시간순 변화
 - 2026-09 말에서 10월 말 사이 여섯 벤더가 의미 레이어로 움직인 시기에 SAP Ontology Manager가 포함됐다.
-- 그 외 날짜가 확인된 변화: 미확인.
+- 2026-12-29: TechEd 정리 기준 Ontology Manager 2027년 예정. Joule Studio와 n8n 연동, governance·audit·human-in-the-loop가 함께 언급됐다. 많은 사용 기업이 S/4HANA 전환과 마스터 데이터 정제 단계에 있어 Agent 기술만으로는 부족하다는 지적이 붙었다.
 
 ## 승인과 권한 기본값
 - 7wData 대조에서 SAP는 자사 팀이 정의, 구축한다고 설명하는 쪽으로 분류됐다. 고객 도메인 소유자가 승인하는 구조인지, 기본 권한이 무엇인지는 미확인이다.
@@ -30,7 +30,7 @@ owner: Knowledge Hub (제안)
 - GA 여부와 서울 리전 지원: 미확인.
 
 ## 주장과 한계
-- 확인 출처가 시장 정리와 벤더 비교 수준이라 제품 상태의 공식 문서 대조가 남아 있다.
+- 확인 출처가 시장 정리, 벤더 비교, 전문지 TechEd 정리 수준이라 제품 상태의 공식 문서 대조가 남아 있다. 2027년 일정은 전문지 정리 기준이다.
 - 정확도 수치: 미확인.
 
 ## 실사 질문

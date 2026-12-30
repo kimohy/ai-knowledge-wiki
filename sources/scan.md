@@ -584,3 +584,22 @@ Threads Recent 검색(온톨로지 AI, 지식그래프 온톨로지, 시맨틱 �
 - 오늘의 중심은 검증과 집행의 경계입니다. 타입 검증은 사실의 진위를 보장하지 않고, Ontology가 있어도 업무 정책은 Agent가 규칙을 읽어 적용하기를 기대하는 구조에서는 놓칩니다. 정책과 단위, 기준일은 Semantic API 같은 실행 경로에서 집행해야 매번 적용됩니다.
 - 시간과 신선도가 요청 설계로 내려왔습니다. as_of와 cutoff를 분리하면 발행 당시 보고와 나중에 안 정보로의 재작성을 가를 수 있고, 원천이 늦으면 전체를 막는 대신 해당 질문만 보류할 수 있습니다. 전사 AX 제안 아키텍처에 이 셋과 공유 메모리 쓰기 승인·정정 경로를 반영했습니다.
 - Salesforce 발표는 신원 분리가 제품 기본 기능이 됐음을 보여 주지만, 어제 Boundary의 연결 단위 승인과 인자 출처 검사를 대체하지는 않습니다. 공유 메모리의 쓰기 거버넌스는 여전히 비어 있는 칸입니다. X 원문은 공개 검색으로 확인되지 않았습니다.
+
+## 2026-12-30 10:24 스캔
+
+Threads Recent 검색(온톨로지 AI, 지식그래프 온톨로지, 시맨틱 레이어, semantic layer AI)과 social.search(2026-12-29 이후)를 확인했습니다. 지켜보는 @ilhyukahn·@bryanaiphd_·@chihuahua_ai.lab의 새 관련 글은 검색되지 않았고, 시맨틱 레이어 검색은 동음이의 노이즈가 대부분이었습니다. site:x.com 공개 검색에서는 X 원문이 검색되지 않아, X 논의는 이번에도 확인 범위에 넣지 못했습니다. 빅테크·데이터 플랫폼(Microsoft Fabric IQ, Google Knowledge Catalog, AWS Context, Databricks Unity Ontology, Snowflake Business Ontology·Cortex Sense, Palantir Ontology, Salesforce/Tableau, SAP, ServiceNow, IBM, Oracle, dbt Labs, Apache Ossie)은 공개 웹으로 확인했으나 2026-12-29 이후 새 공식 발표는 찾지 못했습니다. 아래는 새로 확인한 자료입니다. 항목별 분석은 wiki/analysis/research-2026-12-30.md에 있습니다.
+
+### Threads
+- 2026-12-30 10:16 KST, 이승훈 (@kosena21): Timbr.ai 홍보 글입니다. SQL 네이티브 Ontology가 비즈니스 용어와 유효한 데이터 경로를 정의하고, 전문가가 검증한 답을 조직 기억으로 제안하며, 쿼리는 접근 권한에 따라 실행돼 감사 기록이 남고 데이터는 옮기지 않는다고 주장합니다. 국내 벤더 홍보이므로 제품 주장은 검증 근거가 아니지만, "활성 고객 매출" 같은 정의 충돌을 판매 문법의 중심에 둔 점은 국내 시장 신호로 기록합니다. https://www.threads.com/@kosena21/post/Dhjc1EgHyv1
+- 2026-12-30 07:45 KST, JaewonLee (@hyeyum_people): 응용 Ontology와 LLM을 연계해 실제 서비스를 구현·배포해 보는 경험이 중요하다는 개인 글입니다. 논리학·서비스 디자인·시스템 디자인 선수 지식과 해외 전문가 커뮤니티 참여를 전제로, 첫 결과물이 조악해도 구현하고 배포하면서 검증 가능성을 높이는 부트스트래핑을 제안합니다. 효과 수치는 없지만, 자체 구축 신호가 국내 개인 실무자 쪽에서도 이어진다는 점에서 기록합니다. https://www.threads.com/@hyeyum_people/post/DhjLoEyEzaf
+
+### 웹·공식 발표
+- 2026-12-29, E3 Magazine, SAP TechEd 2026 정리: SAP Knowledge Graph를 SAP 애플리케이션 중심에서 고객 고유 정보와 비SAP 소스까지 넓히고, 그 기반인 SAP Business Data Cloud Ontology Manager는 2027년 제공 예정이라고 전합니다. Joule Studio와 n8n 연동, governance·audit·human-in-the-loop도 함께 언급됩니다. 다만 많은 SAP 사용 기업이 S/4HANA 전환, 프로세스 조화, 마스터 데이터 정제 단계에 있어 Agent 기술만으로는 부족하다는 지적이 붙습니다. SAP 공식 발표가 아닌 전문지 정리라 일정과 상태는 공식 문서 대조가 남아 있습니다. https://e3mag.com/en/teched-2026-die-grundlagen-fuer-das-autonomous-enterprise/
+- 2026-12-29, Peter Baumann, "December Trends for Data, Analytics & AI": 12월 벤더 움직임을 Agent에게 더 많은 실행을 허용하면서 동시에 누가 멈출 수 있는지를 정한 달로 정리합니다. MCP로 파이프라인 구축·데이터 제품 발행·인프라 관리가 열렸고, 통제 지점은 신원(AWS IAM for Agents 프리뷰, ServiceNow AI Passport), 규칙(Collibra Agent Contracts, CData 정책 엔진), 접근 시 검사(EDB Agent Governance, LangSmith Tool Gateway), 개입(Collibra Guardian Agents, Redpanda Agent Kill Switch) 네 곳으로 나뉩니다. 의미 쪽에서는 Ossie를 읽고 쓰는 도구가 늘고 Draft 0.3.0에 Ossie Ontology가 들어갔지만 공식 Apache 릴리스는 아직 없으며, OntologyBench에서 검증된 Ontology는 다섯 Agent를 8.2~13.2점 올렸으나 자체 생성 Ontology는 유의한 이득이 없었다고 전합니다. 제3자 월간 정리라 개별 제품 상태는 벤더 문서 대조가 전제입니다. https://peterbaumann.substack.com/p/december-trends-for-data-analytics
+- 2026-12-29, PAASUP, "When in Doubt, Deny": 정책 엔진이 판단할 수 없을 때의 기본값을 다룹니다. Kong은 2026-12-17 Konnect Policies GA에서 정책을 평가할 수 없으면 요청을 거부한다고 밝혔고, Bloom Atlas 2026은 자사 소프트웨어를 쓰는 10,000개 이상 엔드포인트에서 Agent 세션 다섯 중 하나가 권한 프롬프트를 끈 상태로 돌았다고 보고합니다. 회사 데이터에 대한 결정은 fail closed가 기본이어야 하고, 가용성만 지키는 quota·rate limit 검사는 fail open이 합리적일 수 있으며, "판단 불가로 거부"와 "규칙으로 거부"를 로그에서 구분해야 한다는 정리입니다. Bloom 수치는 자사 고객 편향이 있는 벤더 보고이고, 글 자체도 자사 게이트웨이 홍보를 겸합니다. https://ideas.paasup.io/global/failcloseden/
+- 2026-12-29, João Vitor Martins, "Unity Ontology and Apache Ossie": Databricks Unity Ontology(2026-12-16)와 Apache Ossie를 나란히 본 실무자 글입니다. Unity Ontology의 91% 대 45%·58% 수치는 Databricks 자체 테스트임을 스스로 밝히고, 오픈소스 코드는 프로토타입 브랜치에 있으며 Ossie 왕복에서는 지표 손실과 접근 규칙 미전파가 확인됐다는 기존 분석을 인용합니다. 직접 테스트하지 않았다고 명시한 글이라 새 근거는 아니지만, 저장 장소(Unity Ontology)와 교환 형식(Ossie)의 역할 구분이 실무자 언어로 수렴했다는 신호입니다. https://www.mrtinsjoao.com/blog/semantic-layer-agents-databricks-snowflake
+
+### 시사점
+- 오늘의 중심은 기본값입니다. 정의 발행 권한의 기본값(12월 26일 Unity Ontology 논의)에 이어, 정책 엔진이 판단할 수 없을 때의 기본값까지 설계 항목으로 올라왔습니다. 승인 프롬프트는 사용자가 끌 수 있으므로 통제는 프롬프트가 아니라 게이트웨이 기본값에 있어야 하고, 판단 불가 거부는 규칙 거부와 구분해 기록해야 합니다. 전사 AX 제안 아키텍처에 fail-closed 원칙을 반영했습니다.
+- SAP Ontology Manager는 2027년 예정이라는 일정이 구체화됐습니다. 기존 Wiki의 "가을 벤더 비교에서 언급" 수준에서 한 칸 나아갔지만, 전문지 정리 기준이라 공식 문서 대조가 남아 있고, SAP Knowledge Graph의 비SAP 확장도 같은 일정에 묶입니다.
+- 국내 신호는 여전히 홍보와 개인 경험 단계입니다. Timbr.ai 홍보와 응용 Ontology 구현 경험은 Ontology가 국내 판매·실무 언어가 됐음을 보여 주지만, 효과 검증 자료는 아닙니다. X 원문은 공개 검색으로 확인되지 않았습니다.
