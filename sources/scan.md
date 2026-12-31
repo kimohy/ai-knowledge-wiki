@@ -603,3 +603,21 @@ Threads Recent 검색(온톨로지 AI, 지식그래프 온톨로지, 시맨틱 �
 - 오늘의 중심은 기본값입니다. 정의 발행 권한의 기본값(12월 26일 Unity Ontology 논의)에 이어, 정책 엔진이 판단할 수 없을 때의 기본값까지 설계 항목으로 올라왔습니다. 승인 프롬프트는 사용자가 끌 수 있으므로 통제는 프롬프트가 아니라 게이트웨이 기본값에 있어야 하고, 판단 불가 거부는 규칙 거부와 구분해 기록해야 합니다. 전사 AX 제안 아키텍처에 fail-closed 원칙을 반영했습니다.
 - SAP Ontology Manager는 2027년 예정이라는 일정이 구체화됐습니다. 기존 Wiki의 "가을 벤더 비교에서 언급" 수준에서 한 칸 나아갔지만, 전문지 정리 기준이라 공식 문서 대조가 남아 있고, SAP Knowledge Graph의 비SAP 확장도 같은 일정에 묶입니다.
 - 국내 신호는 여전히 홍보와 개인 경험 단계입니다. Timbr.ai 홍보와 응용 Ontology 구현 경험은 Ontology가 국내 판매·실무 언어가 됐음을 보여 주지만, 효과 검증 자료는 아닙니다. X 원문은 공개 검색으로 확인되지 않았습니다.
+
+## 2026-12-31 10:24 스캔
+
+Threads Recent 검색(온톨로지 AI, 지식그래프 온톨로지, 시맨틱 레이어, semantic layer AI)과 social.search(2026-12-30 이후)를 확인했습니다. 지켜보는 @ilhyukahn·@bryanaiphd_·@chihuahua_ai.lab의 새 관련 글은 검색되지 않았고, 시맨틱 레이어 검색은 동음이의 노이즈가 대부분이었습니다. site:x.com 공개 검색에서는 X 원문이 검색되지 않아, X 논의는 이번에도 확인 범위에 넣지 못했습니다. 빅테크·데이터 플랫폼(Microsoft Fabric IQ, Google Knowledge Catalog, AWS Context, Databricks Unity Ontology, Snowflake Business Ontology·Cortex Sense, Palantir Ontology, Salesforce/Tableau, SAP, ServiceNow, IBM, Oracle, dbt Labs, Apache Ossie)은 공개 웹으로 확인했으나 2026-12-30 이후 새 공식 발표는 찾지 못했습니다. 아래는 새로 확인한 자료입니다. 항목별 분석은 wiki/analysis/research-2026-12-31.md에 있습니다.
+
+### Threads
+- 2026-12-31 08:30 KST, 윤준하 (@luvelytomie): Knowledge Graph는 사실을 점과 선으로 저장한 것, Ontology는 그 점과 선의 종류를 정한 설계도, GraphRAG는 그래프를 따라가 찾은 내용을 AI에 넘기는 방법이라고 구분합니다. 새 주장은 아니지만 국내 실무자 언어로 세 용어 구분이 수렴했다는 신호이며, Ontology 없이 Knowledge Graph를 만들 수는 있어도 GraphRAG는 어렵다는 경계가 핵심입니다. https://www.threads.com/@luvelytomie/post/Dhl1fqADEkj
+- 2026-12-30 22:17 KST, JaewonLee (@hyeyum_people): BX·UX처럼 직관과 인식을 다루는 분야에서도 인터페이스 요소·관계와 설계 의사결정 추론의 상당 부분은 설명·검증·계산 가능한 형태로 모델링할 수 있다고 적습니다. 직관 전부를 형식화하는 것이 아니라 형식화할 수 있는 영역을 식별해 명시적 지식 표현으로 옮기는 것이며, LLM의 논리적 일관성·근거 명시성·검증 가능성 한계를 보완한다는 주장입니다. 효과 수치는 없는 개인 연구 방향 글입니다. https://www.threads.com/@hyeyum_people/post/DhkvaDPmZ8Y
+- 2026-12-31 08:27 KST, 비트겐하우스 (@wittgenhaus): NVIDIA auto-ontology 공개를 소개한 글입니다. 데이터베이스 메타데이터를 분석해 Agent가 업무 맥락을 이해하게 한다는 요지이나, auto-ontology 자체는 이전 스캔에서 이미 확인한 자료라 새 근거로 세지 않습니다. 원문 직접 조회가 빈 결과로 돌아와 social.search 요약 범위로만 기록합니다. https://www.threads.com/@wittgenhaus/post/Dhl1OKAmipT
+
+### 웹·실구축
+- 2026-12-30 갱신, Gary A. Stafford, "When AI Agents Need an Ontology and a Semantic Layer": 12월 28일에 본 Harbor Credit 기록의 확장판입니다. 다섯 원천 시스템과 그래프 동기화를 분리해, 소유 관계 갱신이 아직 그래프에 반영되지 않았으면 잔액 질의는 답하고 그룹 보고는 보류하는 신선도 게이팅을 질문 단위로 보여 줍니다. 관계만 바뀐 정정(보증인 교체)은 행 변경만 보는 증분 파이프라인이 놓칠 수 있고, 반대로 웨어하우스가 최신이어도 그래프 조회가 옛 관계를 반환할 수 있다는 양방향 함정이 핵심입니다. Arize Phoenix 추적에서는 모델 호출 두 번과 MCP query 한 번, 원천 다섯 곳 60회·Fuseki 3회 읽기를 분리해, 정렬이 페이지 절단 전에 일어났는지를 검증합니다. 단일 세션 비교 수치(3/9·7/9·9/9)는 그대로이며 통계 결론으로 읽으면 안 됩니다. https://blog.latentthoughts.com/when-ai-agents-need-an-ontology-and-a-semantic-layer
+- 2026-12-30 갱신, ClickHouse Loom 문서, "Best ontology tool for AI agents": 코딩 Agent용 팀 용어집을 각 용어의 코드 참조에 붙이고, 참조한 코드가 이름 변경·수정·삭제되면 용어를 possibly stale로 표시하는 구조를 설명합니다. OWL·RDF·SKOS는 읽지 않으며, 기존 OWL·SKOS는 loom-ontology/1로 옮겨 plan을 거쳐 적용하고 plan의 digest가 움직이면 아무것도 쓰지 않습니다. 자사 제품 문서의 비교이므로 우열 주장은 근거로 쓰지 않고, 정의가 낡았음을 코드 변경에서 감지하는 장치와 plan/apply 분리만 기록합니다. LongMemEval-S 92.0%는 자사 실행 수치로 Ontology 도구 비교가 아닙니다. https://loom.clickhouse.com/docs/guides/best-ontology-tool-for-ai-agents
+
+### 시사점
+- 오늘의 중심은 신선도의 단위입니다. 원천이 최신인가가 아니라 이 질문에 필요한 원천과 관계가 반영됐는가를 재야 하며, 관계만 바뀐 정정은 행 변경 감시로는 잡히지 않습니다. 전사 AX 제안 아키텍처에 질문 단위 신선도 게이팅, 관계 변경 감지, 모델 선택과 계산을 분리하는 추적 기록을 반영했습니다.
+- 정의가 낡는 경로도 하나 더 구체화됐습니다. 코드에 붙은 용어는 코드 변경에서 stale 표시를 받을 수 있지만, 업무 정의는 코드 참조가 없을 수 있어 소유자 재검토 주기와 변경 감지를 따로 설계해야 합니다.
+- 새 공식 발표는 없었고 국내 신호는 개념 구분과 개인 연구 방향 단계입니다. X 원문은 공개 검색으로 확인되지 않았습니다.
