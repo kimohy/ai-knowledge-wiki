@@ -621,3 +621,21 @@ Threads Recent 검색(온톨로지 AI, 지식그래프 온톨로지, 시맨틱 �
 - 오늘의 중심은 신선도의 단위입니다. 원천이 최신인가가 아니라 이 질문에 필요한 원천과 관계가 반영됐는가를 재야 하며, 관계만 바뀐 정정은 행 변경 감시로는 잡히지 않습니다. 전사 AX 제안 아키텍처에 질문 단위 신선도 게이팅, 관계 변경 감지, 모델 선택과 계산을 분리하는 추적 기록을 반영했습니다.
 - 정의가 낡는 경로도 하나 더 구체화됐습니다. 코드에 붙은 용어는 코드 변경에서 stale 표시를 받을 수 있지만, 업무 정의는 코드 참조가 없을 수 있어 소유자 재검토 주기와 변경 감지를 따로 설계해야 합니다.
 - 새 공식 발표는 없었고 국내 신호는 개념 구분과 개인 연구 방향 단계입니다. X 원문은 공개 검색으로 확인되지 않았습니다.
+
+## 2027-01-01 10:24 스캔
+
+Threads Recent 검색(온톨로지 AI, 지식그래프 온톨로지, semantic layer AI)과 social.search(2026-12-31 이후, 지켜보는 @ilhyukahn·@bryanaiphd_·@chihuahua_ai.lab 포함)를 확인했습니다. 지켜보는 세 계정의 새 관련 글은 검색되지 않았고, semantic layer AI 검색은 동음이의 노이즈가 대부분이었습니다. site:x.com 공개 검색에서는 X 원문이 검색되지 않아, X 논의는 이번에도 확인 범위에 넣지 못했습니다. 빅테크·데이터 플랫폼(Microsoft Fabric IQ, Google Knowledge Catalog, AWS Context, Databricks Unity Ontology, Snowflake Business Ontology·Cortex Sense, Palantir Ontology, Salesforce/Tableau, SAP, ServiceNow, IBM, Oracle, dbt Labs, Apache Ossie)은 공개 웹으로 확인했으나 2026-12-31 이후 새 공식 발표는 찾지 못했습니다. 아래는 새로 확인한 자료입니다. 항목별 분석은 wiki/analysis/research-2027-01-01.md에 있습니다.
+
+### Threads
+- 2027-01-01 08:30 KST, 윤준하 (@luvelytomie): 오픈소스 Ontology Anything을 소개합니다. PDF·Word·HWP 등 문서에서 Ontology 설계도대로 Knowledge Graph를 뽑되, AI가 뽑은 사실은 원문에서 그 문장이 실제로 찾아질 때만 남기고 못 찾으면 이유를 붙여 따로 빼 두며, 사실마다 쪽·줄 출처가 붙는다는 검증 방식이 핵심입니다. 게시자는 성능 수치가 제작자 직접 측정이고 튜닝에 안 쓴 문서에서는 점수가 내려간다고 README에 적혀 있다고 덧붙였고, 본인은 아직 README만 읽은 단계라고 밝혔습니다. https://www.threads.com/@luvelytomie/post/DhoaTsmjBAD
+- 2027-01-01 08:26 KST, JaewonLee (@hyeyum_people): 정서적 웰빙 지원 서비스 HAM에 QLoRA 로컬 LLM 파인튜닝을 실험하고, 제한된 자원으로 도메인 특화 모델과 응용 Ontology 기반 지식 표현·추론 체계를 연계할 수 있을지 검토하겠다는 새해 계획입니다. 결과 수치는 없는 개인 연구 계획이라, 국내 개인 실무자 쪽에서 모델 튜닝과 Ontology 연계를 함께 보는 신호로만 기록합니다. https://www.threads.com/@hyeyum_people/post/DhoZ5KKmcN6
+
+### 웹·논문·오픈소스
+- 2026-12-06 생성, 2027-01-01 확인, gogoymh/ontology-anything: 텍스트·PDF·Office·HWP·이미지·음성·영상을 schema에 맞춘 개체·관계로 바꾸고 사실마다 출처를 남기는 Apache-2.0 Rust CLI·HTTP·gRPC 엔진입니다. 표·코드·채팅처럼 기계가 읽을 수 있는 입력은 모델 호출 없이 처리하고, 나머지는 LLM에 보내되 인용문이 원문에서 찾아지는 사실만 남기고 나머지는 held로 분리합니다. 출력은 JSON·JSON-LD·Turtle·Neo4j·GraphML·Mermaid·MCP 기록이며 schema는 YAML·LinkML·OWL·SHACL 등으로 줄 수 있습니다. 수치는 제작자 자체 측정입니다. 7개 언어 200개 사람 주석 문서에서 영어 개체 F1 0.889, 한국어 0.880, 영어 관계 0.620(같은 Gemini 3 Flash의 단순 chunk-and-merge 기준선 0.711·0.696·0.256), 원문이 뒷받침하지 않는 사실 0/2,757이라고 밝히고, 튜닝에 쓰지 않은 200개 held-out 문서에서도 0/2,653이라고 적습니다. Threads 게시자의 "튜닝에 안 쓴 문서에서 점수가 내려간다"는 주의와 README의 held-out 주장이 함께 있으므로, 독립 재현 전에는 수치보다 원문 대조를 통과 조건으로 둔 설계만 근거로 씁니다. https://github.com/gogoymh/ontology-anything
+- 2026-12-29 제출, Puyu Wang 외, "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents" (arXiv:2612.47277v1): Ontology 탐색·편집·정렬·변경 검토를 공유 지속 워크스페이스에서 수행하는 오픈소스 프레임워크입니다. 도구 64개, CLI, 사전 정의 워크플로, Agent 여섯 개를 제공하고 대화형, MCP 서버(Claude Code 등 외부 Agent 도구 연동), 비화형 프로그램 호출을 지원해 사람 개입형 Ontology 엔지니어링을 전제합니다. 평가는 합성 Ontology와 작고 널리 쓰이는 Ontology로 만든 28개 과제 기능 테스트에서 Claude Haiku 5.5로 132/139 실행 통과, OAEI 2026 Anatomy 정렬 F1 0.955(최고 시스템 0.951), Digital Humanities 여덟 사례 평균 F1 0.81(개방 가중 모델 0.80, 최고 시스템 0.61)입니다. 저자 평가이고 작은 Ontology 중심이라 전사 규모 편집·승인 운영으로 바로 옮기면 안 되지만, Ontology를 한 번 읽는 파일이 아니라 Agent와 사람이 함께 고치는 작업 공간으로 둔 형태가 구체화됐습니다. https://arxiv.org/abs/2612.47277v1
+- 2026-12-30 공개, Dmitrii Kondratev, "Live Ontologies: An Evolving Semantic Layer for an LLM Wiki": LLM Wiki의 산문만으로는 개체·관계·동일 개체 판정이 암묵적으로 남는다는 문제에서 출발해, Wiki(Markdown 페이지), Knowledge Graph(타입 있는 개체·관계), Ontology(진화하는 의미 schema) 세 층을 함께 두는 실험 프레임워크입니다. LLM으로 schema 생성·진화, 원문에서 Ontology 인스턴스 추출, 인스턴스 간 개체 정렬, 지식 통합을 수행하고 소크라테스 이전 철학 Wiki로 시연합니다. 실험 단계이며 기업 데이터·권한·승인 운영 검증은 없지만, 이 Wiki처럼 산문 페이지 중심인 구조에 명시적 의미층을 얹을 때 무엇이 필요한지를 보여 줍니다. http://community.deeplearning.ai/t/live-ontologies-an-evolving-semantic-layer-for-an-llm-wiki/897400
+
+### 시사점
+- 오늘의 중심은 추출과 편집의 검증 위치입니다. Ontology Anything은 모델이 뽑은 사실을 원문 인용이 찾아질 때만 통과시키고, Semantic-Agent는 Ontology 편집을 사람 개입이 가능한 지속 워크스페이스와 변경 검토 과제로 묶습니다. 어제까지의 타입 검증 대 사실 검증 구분에, 추출 단계에서는 원문 대조를 통과 조건으로, 편집 단계에서는 변경 검토를 작업 단위로 두는 설계가 붙었습니다.
+- LLM Wiki 쪽에서는 산문 페이지 위에 타입 있는 그래프와 진화하는 schema를 얹는 실험이 나왔습니다. 이 Wiki의 frontmatter와 링크만으로는 개체 동일성과 관계 타입이 암묵적이라는 한계를 그대로 비추므로, 개념 페이지에 명시적 의미층이 필요한 조건을 적어 두었습니다.
+- 새 공식 발표는 없었고 국내 신호는 오픈소스 소개와 개인 연구 계획 단계입니다. X 원문은 공개 검색으로 확인되지 않았습니다.
