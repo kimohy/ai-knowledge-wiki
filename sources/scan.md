@@ -639,3 +639,22 @@ Threads Recent 검색(온톨로지 AI, 지식그래프 온톨로지, semantic la
 - 오늘의 중심은 추출과 편집의 검증 위치입니다. Ontology Anything은 모델이 뽑은 사실을 원문 인용이 찾아질 때만 통과시키고, Semantic-Agent는 Ontology 편집을 사람 개입이 가능한 지속 워크스페이스와 변경 검토 과제로 묶습니다. 어제까지의 타입 검증 대 사실 검증 구분에, 추출 단계에서는 원문 대조를 통과 조건으로, 편집 단계에서는 변경 검토를 작업 단위로 두는 설계가 붙었습니다.
 - LLM Wiki 쪽에서는 산문 페이지 위에 타입 있는 그래프와 진화하는 schema를 얹는 실험이 나왔습니다. 이 Wiki의 frontmatter와 링크만으로는 개체 동일성과 관계 타입이 암묵적이라는 한계를 그대로 비추므로, 개념 페이지에 명시적 의미층이 필요한 조건을 적어 두었습니다.
 - 새 공식 발표는 없었고 국내 신호는 오픈소스 소개와 개인 연구 계획 단계입니다. X 원문은 공개 검색으로 확인되지 않았습니다.
+
+## 2027-01-02 10:24 스캔
+
+Threads Recent 검색(온톨로지 AI, semantic layer AI)과 social.search(2027-01-01 이후, 지켜보는 @ilhyukahn·@bryanaiphd_·@chihuahua_ai.lab 포함)를 확인했습니다. 지켜보는 세 계정의 새 관련 글은 검색되지 않았고, semantic layer AI 검색은 동음이의 노이즈였습니다. site:x.com 공개 검색에서는 X 원문이 검색되지 않아, X 논의는 이번에도 확인 범위에 넣지 못했습니다. 빅테크·데이터 플랫폼(Microsoft Fabric IQ, Google Knowledge Catalog, AWS Context, Databricks Unity Ontology, Snowflake Business Ontology·Cortex Sense, Palantir Ontology, Salesforce/Tableau, SAP, ServiceNow, IBM, Oracle, dbt Labs, Apache Ossie)은 공개 웹으로 확인했으나 2027-01-01 이후 새 공식 발표는 찾지 못했습니다. 아래는 새로 확인한 자료입니다. 항목별 분석은 wiki/analysis/research-2027-01-02.md에 있습니다.
+
+### Threads
+- 2027-01-02 08:09 JST, JaewonLee (@hyeyum_people): UX 정성 데이터에서 Software Concept를 도출하는 과정에 BFO와 다니엘 잭슨의 Concept Design을 연결할 수 있는지 주목한다는 개인 연구 방향 글입니다. 효과 수치는 없지만 Ontology 논의가 제품 개념 설계로 번지는 국내 신호로 기록합니다. https://www.threads.com/@hyeyum_people/post/Dhq8skdmaJ0
+- 2027-01-01 13:06 JST, JaewonLee (@hyeyum_people): 철학과 응용 Ontology의 분류 역할과, 계산 가능성·실제 프로그래밍이 요구하는 다른 층을 구분하는 글입니다. social.search 요약 범위로 확인했습니다. https://www.threads.com/@hyeyum_people/post/Dho54eEmZMN
+
+### 웹·문서·논문
+- 2027-01-01경 갱신, Kepler, "How Do AI Agents Use an Ontology?": Agent 실행을 이름 해석·링크 이동·정의 적용·권한 확인·행동·기록 여섯 단계로 나누고 단계별 실패 방식을 붙인 가이드입니다. 네 플랫폼 기본값 대조(Palantir 편집 자동 적용 또는 검토 staging 선택, Databricks 페이지 생성은 초안 저장 후 사람 게시, Microsoft ontology agent는 Act 모드 전환 후 적용·data agent는 읽기 전용, Snowflake는 승인 노드만 Cortex 제공)가 핵심이며, 플랫폼 설명은 2026-12-29 벤더 문서 기준이고 예시 사례는 가공된 것입니다. https://kepler.ai/guides/how-ai-agents-use-an-ontology/
+- 2027-01-01, BOAZ Research, "데이터 의미의 표준화: 시맨틱 레이어, 온톨로지, 그리고 Apache Ossie": Ossie의 세 문서 구조와 ai_context, 표준이 맡지 않는 영역(hidden은 접근 제어가 아니고 행동은 설명만 하며 실행·권한·조율은 하지 않음), 스펙 0.3.0.dev0의 불안정과 도구별 지원 차이를 한국어로 정리했습니다. 인용된 dbt Labs 벤치마크는 벤더 자체 측정이고 작은 데이터셋이라는 한계를 글 스스로 밝힙니다. https://medium.com/@boaz.team.research/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%98%EB%AF%B8%EC%9D%98-%ED%91%9C%EC%A4%80%ED%99%94-%EC%8B%9C%EB%A7%A8%ED%8B%B1-%EB%A0%88%EC%9D%B4%EC%96%B4-%EC%98%A8%ED%86%A8%EB%A1%9C%EC%A7%80-%EA%B7%B8%EB%A6%AC%EA%B3%A0-apache-ossie-745132431c6a
+- 2027-01-01 갱신, Classifyre 문서, "What Is Apache Ossie": Ossie를 쓰는 오픈소스 제품 문서로, "내보낸 파일은 정의이지 권한이 아니다"라는 경계를 명시합니다. 형식에는 접근 권한을 적는 말이 없고 마스킹·행 규칙은 제공 시스템에 남으며, 가져오기는 변경분을 보여 주고 초안으로 넣어 사람이 게시합니다. https://docs.classifyre.com/semantic-layer/apache-ossie/
+- 2027-01-01 게시, ObjectOS, "온톨로지 기반 시맨틱 레이어: AI와 보고서의 숫자는 왜 다를까": 샘플 12건 자사 플랫폼 테스트로, 정의를 바꿔도 소비자에게 알림이 가지 않고, 같은 이름의 정의가 둘 있어도 검증이 통과하며, 차트 카드에만 붙은 조건은 Agent 조회에서 찾을 수 없다는 운영 빈틈 세 가지를 보여 줍니다. 실제 AI 모델 없이 스크립트 조회로 진행한 벤더 자체 테스트입니다. https://www.objectos.ai/ko/blog/ontology-based-semantic-layer-for-ai-agents/
+- 2027-01-01 기록, AlignKG (arXiv:2612.49363): Ontology 안내로 학술·실무 양쪽에서 Knowledge Graph를 구축하고 중요도 가중 전문가 검증을 단계로 넣은 프레임워크입니다. 정밀도 63.7% 등 수치는 저자 평가를 전한 제3자 요약 범위이며 원문 전체 대조가 남아 있습니다. https://arxiv.org/abs/2612.49363
+
+### 시사점
+- 오늘의 중심은 정의의 경계와 변경입니다. Ossie 파일은 정의를 옮기지만 권한을 옮기지 않고, 정의 변경은 소비자에게 자동으로 알려지지 않으며, Agent 실행은 매 읽기 권한 확인과 기록이 없으면 단계마다 조용히 틀립니다. 전사 AX 제안에 정의 변경 알림, 중복 정의 경고, 카드 조건의 정의 승격, Agent 실행 여섯 단계를 반영했습니다.
+- 새 공식 발표는 없었고 국내 신호는 개인 연구 방향과 Ossie 본격 정리 단계입니다. X 원문은 공개 검색으로 확인되지 않았습니다.

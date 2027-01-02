@@ -2,7 +2,7 @@
 type: Concept
 title: OKF와 Apache Ossie
 status: approved
-updated: 2026-12-28
+updated: 2027-01-02
 owner: Knowledge Hub (제안)
 ---
 
@@ -95,3 +95,7 @@ default_time_dimension: date_dim.fiscal_quarter
 4. 개인정보 규칙의 집행은 어느 층이 맡는가.
 
 관련: [Semantic Layer](semantic-layer.md) · [LLM Wiki](llm-wiki.md) · [상세 분석](../sources/okf-ossie.md)
+
+## 2027-01-02 보강: 파일은 정의이지 권한이 아니다
+
+BOAZ Research의 Ossie 정리(2027-01-01)와 Classifyre 제품 문서(2027-01-01 갱신)가 같은 경계를 양쪽에서 확인한다. Ossie의 hidden 속성은 접근 제어가 아니며, 행동 논의 초안은 "Ossie describes an operation. It does not execute, authorize, or orchestrate it"로 범위를 긋고 0.3.0 이후로 미뤄졌다. Classifyre는 "내보낸 파일은 정의이지 권한이 아니다"라고 적는다. 형식에는 누가 볼 수 있는지를 적는 말이 없고 마스킹·행 규칙은 데이터를 제공하는 시스템에 남으므로, 이식성 평가는 정의 파일 이동과 권한 이동을 분리해서 재야 한다. 스펙은 0.3.0.dev0으로 아직 바뀌고 있고, 한 실무자 시험에서는 지표 16개 중 12개를 Ossie SQL로 표현하지 못했으며 도구별 지원 버전이 갈렸다. 도입 판단은 파일럿 범위에서, 사용하는 도구의 최신 문서 대조를 전제로 한다.
